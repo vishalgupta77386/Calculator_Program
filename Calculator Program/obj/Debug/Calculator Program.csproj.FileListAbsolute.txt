@@ -1,0 +1,7 @@
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\bin\Debug\Calculator Program.exe.config
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\bin\Debug\Calculator Program.exe
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\bin\Debug\Calculator Program.pdb
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\obj\Debug\Calculator Program.csproj.AssemblyReference.cache
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\obj\Debug\Calculator Program.csproj.CoreCompileInputs.cache
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\obj\Debug\Calculator Program.exe
+C:\Users\Vishal\OneDrive\Desktop\MVC\Calculator Program\Calculator Program\obj\Debug\Calculator Program.pdb
